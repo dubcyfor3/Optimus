@@ -1,0 +1,180 @@
+{
+  "artifact_type": "dense_unmask_estimator",
+  "source": "output/all_streaming/JetLM/SDAR-8B-Chat-b32/anon8231489123/ShareGPT_Vicuna_unfiltered",
+  "source_points": [
+    {
+      "chunk_size": 0,
+      "expected_unmask": 0.0
+    },
+    {
+      "chunk_size": 1,
+      "expected_unmask": 0.9999750114578145
+    },
+    {
+      "chunk_size": 3,
+      "expected_unmask": 1.4241713100484723
+    },
+    {
+      "chunk_size": 4,
+      "expected_unmask": 1.8180567078531997
+    },
+    {
+      "chunk_size": 6,
+      "expected_unmask": 2.495997823178613
+    },
+    {
+      "chunk_size": 8,
+      "expected_unmask": 3.079279449311377
+    },
+    {
+      "chunk_size": 12,
+      "expected_unmask": 3.969153074915887
+    },
+    {
+      "chunk_size": 16,
+      "expected_unmask": 4.5430109460917825
+    },
+    {
+      "chunk_size": 24,
+      "expected_unmask": 5.512254104078501
+    },
+    {
+      "chunk_size": 32,
+      "expected_unmask": 6.0380716072534755
+    }
+  ],
+  "values": [
+    {
+      "chunk_size": 0,
+      "expected_unmask": 0.0
+    },
+    {
+      "chunk_size": 1,
+      "expected_unmask": 0.9999750114578145
+    },
+    {
+      "chunk_size": 2,
+      "expected_unmask": 1.2120731607531434
+    },
+    {
+      "chunk_size": 3,
+      "expected_unmask": 1.4241713100484723
+    },
+    {
+      "chunk_size": 4,
+      "expected_unmask": 1.8180567078531997
+    },
+    {
+      "chunk_size": 5,
+      "expected_unmask": 2.1570272655159064
+    },
+    {
+      "chunk_size": 6,
+      "expected_unmask": 2.495997823178613
+    },
+    {
+      "chunk_size": 7,
+      "expected_unmask": 2.7876386362449947
+    },
+    {
+      "chunk_size": 8,
+      "expected_unmask": 3.079279449311377
+    },
+    {
+      "chunk_size": 9,
+      "expected_unmask": 3.3017478557125046
+    },
+    {
+      "chunk_size": 10,
+      "expected_unmask": 3.524216262113632
+    },
+    {
+      "chunk_size": 11,
+      "expected_unmask": 3.7466846685147597
+    },
+    {
+      "chunk_size": 12,
+      "expected_unmask": 3.969153074915887
+    },
+    {
+      "chunk_size": 13,
+      "expected_unmask": 4.112617542709861
+    },
+    {
+      "chunk_size": 14,
+      "expected_unmask": 4.256082010503835
+    },
+    {
+      "chunk_size": 15,
+      "expected_unmask": 4.399546478297808
+    },
+    {
+      "chunk_size": 16,
+      "expected_unmask": 4.5430109460917825
+    },
+    {
+      "chunk_size": 17,
+      "expected_unmask": 4.664166340840122
+    },
+    {
+      "chunk_size": 18,
+      "expected_unmask": 4.785321735588462
+    },
+    {
+      "chunk_size": 19,
+      "expected_unmask": 4.9064771303368016
+    },
+    {
+      "chunk_size": 20,
+      "expected_unmask": 5.027632525085142
+    },
+    {
+      "chunk_size": 21,
+      "expected_unmask": 5.148787919833482
+    },
+    {
+      "chunk_size": 22,
+      "expected_unmask": 5.2699433145818215
+    },
+    {
+      "chunk_size": 23,
+      "expected_unmask": 5.391098709330161
+    },
+    {
+      "chunk_size": 24,
+      "expected_unmask": 5.512254104078501
+    },
+    {
+      "chunk_size": 25,
+      "expected_unmask": 5.577981291975373
+    },
+    {
+      "chunk_size": 26,
+      "expected_unmask": 5.643708479872244
+    },
+    {
+      "chunk_size": 27,
+      "expected_unmask": 5.7094356677691165
+    },
+    {
+      "chunk_size": 28,
+      "expected_unmask": 5.775162855665988
+    },
+    {
+      "chunk_size": 29,
+      "expected_unmask": 5.84089004356286
+    },
+    {
+      "chunk_size": 30,
+      "expected_unmask": 5.906617231459732
+    },
+    {
+      "chunk_size": 31,
+      "expected_unmask": 5.972344419356603
+    },
+    {
+      "chunk_size": 32,
+      "expected_unmask": 6.0380716072534755
+    }
+  ]
+}

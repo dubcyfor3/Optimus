@@ -1,0 +1,37 @@
+{
+  "artifact_type": "smooth_positive_piecewise_linear_forward_time_estimator",
+  "coefficients": [
+    33.71115401483836,
+    0.010586786596847942,
+    0.03776267860227638,
+    0.06652571313146187
+  ],
+  "features": [
+    "low_intercept",
+    "low_slope",
+    "middle_slope",
+    "high_slope"
+  ],
+  "notes": [
+    "Derived from share/0323_decoding_time_extend32.csv.",
+    "forward_time_ms = decode_time_sec / num_forwards * 1000.",
+    "num_forwards = total_output_tokens / (mean_tokens_per_fwd / mean_tokens_per_fwd_per_seq).",
+    "total_tokens uses mean_tokens_per_fwd from the CSV.",
+    "Batch size is intentionally excluded from this model.",
+    "Each region slope is constrained to stay positive.",
+    "A smooth continuous piecewise-linear model is used with fixed knots at 256 and 512 total tokens.",
+    "A transition half width of 32 tokens is used to blend neighboring regions."
+  ],
+  "region_sample_counts": {
+    "large_tokens": 20,
+    "small_tokens": 9,
+    "tiny_tokens": 52
+  },
+  "sample_count": 81,
+  "source": "share/0323_decoding_time_extend32.csv",
+  "thresholds": {
+    "small_to_large": 512.0,
+    "tiny_to_small": 256.0
+  },
+  "transition_half_width": 32.0
+}
